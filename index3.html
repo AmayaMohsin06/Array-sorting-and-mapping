@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Evaluation</title>
+</head>
+
+<body>
+    <button onclick="myfunction()">Try It!</button>
+    <P id="result"></P>
+    <script>
+        function myfunction() {
+            var x = 8;
+            var y = 2;
+            var a = eval("x+y") + "<br>";
+            var b = eval("10*5") + "<br>";
+            var c = eval("y-x") + "<br>";
+            var res = a + b + c;
+            document.getElementById("result").innerHTML = res;
+        }
+    </script>
+</body>
+
+</html>
